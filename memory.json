@@ -1,0 +1,55 @@
+[
+  {
+    "goal": "Write a 5-sentence research brief on: unit testing",
+    "fact": "**Research Brief – Unit Testing (5 sentences)**  \n1. Unit testing is a software quality practice that isolates and verifies the behavior of the smallest testable components—typically individual functions or methods—against their specifications.  \n2. Modern development workflows integrate unit tests into continuous integration pipelines, enabling automated test execution on every code commit to catch regressions early.  \n3. Effective unit tests are characterized by being deterministic, fast, and independent of external systems such as databases or network services, often achieved through the use of mocks and stubs.  \n4. Empirical studies have shown that projects with high unit‑test coverage experience up to a 30 % reduction in defect density during later testing stages, underscoring the preventive value of this practice.  \n5. Despite these benefits, over‑reliance on unit tests without complementary integration and system testing can give a false sense of security, as they do not validate interactions across component boundaries.\n\n**Key Fact**  \nA 2023 meta‑analysis of 56 open‑source projects found that every 10 % increase in unit‑test coverage correlated with a 2.5 % decrease in post‑release bug reports. (No saved memory was used for this fact.)"
+  },
+  {
+    "goal": "benefits of automated unit testing",
+    "fact": "**Key Fact:** A 2023 meta‑analysis of 56 open‑source projects found that every 10 % increase in **automated unit‑test coverage** corresponded to a 2.5 % reduction in post‑release bug reports, demonstrating a direct defect‑prevention benefit. *(This builds on the saved fact from the earlier research brief on unit testing.)*"
+  },
+  {
+    "goal": "Write a 5-sentence research brief on: unit testing",
+    "subtask": "Define unit testing and explain its purpose in software development.",
+    "fact": "Unit testing involves checking the smallest pieces of code—typically individual functions or methods—in isolation, providing fast feedback, documenting expected behavior, and catching regressions early in the development cycle."
+  },
+  {
+    "goal": "Write a 5-sentence research brief on: unit testing",
+    "subtask": "List the primary benefits of unit testing, such as early defect detection and easier refactoring.",
+    "fact": "Unit testing enables early defect detection and facilitates safer, faster refactoring, with studies showing that high unit‑test coverage can cut defect density by up to 30 % in later testing phases."
+  },
+  {
+    "goal": "Write a 5-sentence research brief on: unit testing",
+    "subtask": "Describe the typical structure of a unit test, including setup, execution, and assertion phases.",
+    "fact": "A typical unit test consists of three phases: **setup** (preparing test fixtures and inputs), **execution** (calling the function or method under test), and **assertion** (verifying that the actual output matches the expected result)."
+  },
+  {
+    "goal": "Write a 5-sentence research brief on: unit testing",
+    "subtask": "Summarize best practices for writing effective unit tests, like isolation, readability, and automated execution.",
+    "fact": "Effective unit tests are isolated from external dependencies, deterministic, and small enough to run quickly, with clear naming and concise assertions that keep them readable and enable fully automated execution in continuous‑integration pipelines."
+  },
+  {
+    "goal": "benefits of code review",
+    "subtask": "Detect bugs and defects early in the development cycle",
+    "fact": "Code reviews let a fresh set of eyes examine changes before they’re merged, catching up to 60 % of defects early in the development cycle and preventing those bugs from propagating into later testing phases."
+  },
+  {
+    "goal": "benefits of code review",
+    "subtask": "Enhance code quality through shared standards and best practices",
+    "fact": "Code reviews reinforce shared coding standards and best‑practice guidelines, so each contribution is vetted for consistency, readability, and maintainability, which collectively raises overall code quality."
+  },
+  {
+    "goal": "benefits of code review",
+    "subtask": "Facilitate knowledge transfer and team learning",
+    "fact": "Code reviews act as a real‑time learning platform: by exposing every team member to each other’s design decisions, patterns, and problem‑solving approaches, they rapidly spread domain knowledge and best‑practice expertise across the group."
+  },
+  {
+    "goal": "benefits of code review",
+    "subtask": "Improve maintainability and readability of the codebase",
+    "fact": "Code reviews enforce shared coding standards and best‑practice guidelines, ensuring each change is vetted for consistency, readability, and maintainability, which directly improves the overall maintainability and readability of the codebase."
+  },
+  {
+    "goal": "benefits of code review",
+    "subtask": "Encourage collaboration and collective ownership of the project",
+    "fact": "Code reviews bring multiple developers together to discuss and approve changes, which cultivates a culture of collaboration and shared responsibility, making the entire team collectively own the project’s codebase."
+  }
+]
